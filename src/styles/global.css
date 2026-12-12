@@ -38,8 +38,8 @@ a { color: inherit; text-decoration: none; }
 .device-note { display: flex; align-items: center; gap: 8px; color: #70877b; font-size: 12px; }
 .device-note::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #51a57c; box-shadow: 0 0 0 4px #51a57c1c; }
 
-.page-content { width: min(100%, 1600px); margin: 0 auto; padding: 42px 32px 80px; }
-.welcome { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(300px, .75fr); align-items: center; gap: 36px; padding: 54px 30px 76px; min-height: min(760px, calc(100svh - 84px)); position: relative; overflow: hidden; }
+.page-content { width: 100%; min-height: 100vh; margin: 0; padding: 0; }
+.welcome { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(300px, .75fr); align-items: center; gap: 36px; padding: clamp(32px, 6vw, 88px); min-height: 100vh; min-height: 100svh; position: relative; overflow: hidden; }
 .welcome-copy-block { position: relative; z-index: 1; }
 .welcome-badge { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 24px; padding: 8px 16px; border: 2px dashed #5bc2cd; border-radius: 999px; color: #85d8df; font-size: 15px; font-weight: 700; }
 .welcome-badge span { font-size: 18px; }
@@ -114,8 +114,8 @@ a { color: inherit; text-decoration: none; }
   .app-header { height: 66px; padding: 0 22px; }
   .device-note { display: none; }
   .main-nav { gap: 20px; }
-  .page-content { padding: 22px 22px 56px; }
-  .welcome { grid-template-columns: 1fr; gap: 14px; min-height: 0; padding: 28px 10px 38px; }
+  .page-content { padding: 0; }
+  .welcome { grid-template-columns: 1fr; gap: 14px; min-height: 100vh; min-height: 100svh; padding: 28px 10px 38px; }
   .welcome h1 { font-size: clamp(42px, 8vw, 62px); }
   .welcome-copy { max-width: 560px; font-size: 15px; }
   .welcome-art { width: min(100%, 340px); justify-self: center; }
@@ -139,7 +139,7 @@ a { color: inherit; text-decoration: none; }
   .brand { font-size: 17px; gap: 8px; }
   .brand-mark { width: 31px; height: 31px; }
   .main-nav { gap: 14px; font-size: 11px; }
-  .page-content { padding: 22px 16px 42px; }
+  .page-content { padding: 0; }
   .welcome { gap: 8px; padding: 24px 4px 30px; }
   .welcome-badge { gap: 7px; margin-bottom: 18px; padding: 7px 12px; font-size: 11px; }
   .welcome h1 { max-width: 100%; font-size: clamp(37px, 10vw, 50px); letter-spacing: -1.5px; }
